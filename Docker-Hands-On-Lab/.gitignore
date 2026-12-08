@@ -1,0 +1,4 @@
+# Keep plain-text verification source scripts and build tools local/private
+# so students only download the obfuscated SOLAR-DOCKER-LAB-MODULE* binaries.
+Module*/src/
+tools/
